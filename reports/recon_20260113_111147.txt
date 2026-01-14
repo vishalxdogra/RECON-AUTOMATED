@@ -1,0 +1,8 @@
+Target: localhost
+
+Server:		14.139.53.132
+Address:	14.139.53.132#53
+
+Name:	localhost
+Address: 127.0.0.1
+

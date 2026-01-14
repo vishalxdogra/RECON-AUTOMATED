@@ -1,0 +1,96 @@
+Target: localhost
+
+Server:		14.139.53.132
+Address:	14.139.53.132#53
+
+Name:	localhost
+Address: 127.0.0.1
+
+PING localhost (127.0.0.1): 56 data bytes
+64 bytes from 127.0.0.1: icmp_seq=0 ttl=64 time=0.106 ms
+64 bytes from 127.0.0.1: icmp_seq=1 ttl=64 time=0.150 ms
+64 bytes from 127.0.0.1: icmp_seq=2 ttl=64 time=0.200 ms
+64 bytes from 127.0.0.1: icmp_seq=3 ttl=64 time=0.187 ms
+
+--- localhost ping statistics ---
+4 packets transmitted, 4 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 0.106/0.161/0.200/0.037 ms
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-01-13 11:11 +0530
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000025s latency).
+Other addresses for localhost (not scanned): ::1
+Not shown: 995 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+3306/tcp open  mysql
+5000/tcp open  upnp
+5432/tcp open  postgresql
+7000/tcp open  afs3-fileserver
+8021/tcp open  ftp-proxy
+
+Nmap done: 1 IP address (1 host up) scanned in 0.06 seconds
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-01-13 11:11 +0530
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000021s latency).
+Other addresses for localhost (not scanned): ::1
+Not shown: 995 closed tcp ports (conn-refused)
+PORT     STATE SERVICE    VERSION
+3306/tcp open  mysql?
+5000/tcp open  http       Werkzeug httpd 3.1.5 (Python 3.14.2)
+5432/tcp open  postgresql PostgreSQL DB 9.6.0 or later
+7000/tcp open  rtsp
+8021/tcp open  tcpwrapped
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port3306-TCP:V=7.98%I=7%D=1/13%Time=6965DB2E%P=arm-apple-darwin25.0.0%r
+SF:(NULL,4D,"I\0\0\0\n9\.3\.0\0\x10\0\0\0\x1e%Y\)!zJ~\0\xff\xff\xff\x02\0\
+SF:xff\xdf\x15\0\0\0\0\0\0\0\0\0\0NS1LD\\Ve\x1e!\"\x06\0caching_sha2_passw
+SF:ord\0")%r(GenericLines,72,"I\0\0\0\n9\.3\.0\0\x10\0\0\0\x1e%Y\)!zJ~\0\x
+SF:ff\xff\xff\x02\0\xff\xdf\x15\0\0\0\0\0\0\0\0\0\0NS1LD\\Ve\x1e!\"\x06\0c
+SF:aching_sha2_password\0!\0\0\x01\xff\x84\x04#08S01Got\x20packets\x20out\
+SF:x20of\x20order")%r(GetRequest,72,"I\0\0\0\n9\.3\.0\0\x11\0\0\0%Uhyi\x1f
+SF:J\x1c\0\xff\xff\xff\x02\0\xff\xdf\x15\0\0\0\0\0\0\0\0\0\0\x15t\x144\+o\
+SF:x0cne\[=y\0caching_sha2_password\0!\0\0\x01\xff\x84\x04#08S01Got\x20pac
+SF:kets\x20out\x20of\x20order")%r(HTTPOptions,72,"I\0\0\0\n9\.3\.0\0\x12\0
+SF:\0\0\nXXJ:H1\.\0\xff\xff\xff\x02\0\xff\xdf\x15\0\0\0\0\0\0\0\0\0\0\\v0M
+SF:\x0f\rj\x1f\x1c`j\x0b\0caching_sha2_password\0!\0\0\x01\xff\x84\x04#08S
+SF:01Got\x20packets\x20out\x20of\x20order")%r(RTSPRequest,72,"I\0\0\0\n9\.
+SF:3\.0\0\x13\0\0\0K4V\t\x108\x1d!\0\xff\xff\xff\x02\0\xff\xdf\x15\0\0\0\0
+SF:\0\0\0\0\0\0\x11\]\+\"10R`!\x01x\x17\0caching_sha2_password\0!\0\0\x01\
+SF:xff\x84\x04#08S01Got\x20packets\x20out\x20of\x20order")%r(RPCCheck,72,"
+SF:I\0\0\0\n9\.3\.0\0\x14\0\0\x0013\)z\x18\x1c\x0b\^\0\xff\xff\xff\x02\0\x
+SF:ff\xdf\x15\0\0\0\0\0\0\0\0\0\x002p7\x1fh\x08t-V\x17\x10\x7f\0caching_sh
+SF:a2_password\0!\0\0\x01\xff\x84\x04#08S01Got\x20packets\x20out\x20of\x20
+SF:order")%r(DNSVersionBindReqTCP,72,"I\0\0\0\n9\.3\.0\0\x15\0\0\0A\x11r{8
+SF::\x07\[\0\xff\xff\xff\x02\0\xff\xdf\x15\0\0\0\0\0\0\0\0\0\0\[M\x1b\x01a
+SF:\x7fZ5\(wjg\0caching_sha2_password\0!\0\0\x01\xff\x84\x04#08S01Got\x20p
+SF:ackets\x20out\x20of\x20order")%r(DNSStatusRequestTCP,72,"I\0\0\0\n9\.3\
+SF:.0\0\x16\0\0\0bqyVxT0\x04\0\xff\xff\xff\x02\0\xff\xdf\x15\0\0\0\0\0\0\0
+SF:\0\0\0\)\)k-}\x02\?\x08@\x12}\)\0caching_sha2_password\0!\0\0\x01\xff\x
+SF:84\x04#08S01Got\x20packets\x20out\x20of\x20order")%r(Help,72,"I\0\0\0\n
+SF:9\.3\.0\0\x17\0\0\0\x1e\x05\x0fUQo~T\0\xff\xff\xff\x02\0\xff\xdf\x15\0\
+SF:0\0\0\0\0\0\0\0\0jzr@F\x0f\x1c\+A\x12d\x0b\0caching_sha2_password\0!\0\
+SF:0\x01\xff\x84\x04#08S01Got\x20packets\x20out\x20of\x20order")%r(SSLSess
+SF:ionReq,72,"I\0\0\0\n9\.3\.0\0\x18\0\0\0u\x15fTxeX\x0f\0\xff\xff\xff\x02
+SF:\0\xff\xdf\x15\0\0\0\0\0\0\0\0\0\0&\*\x0bt\x19bb8A\x02eM\0caching_sha2_
+SF:password\0!\0\0\x01\xff\x84\x04#08S01Got\x20packets\x20out\x20of\x20ord
+SF:er");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port7000-TCP:V=7.98%I=7%D=1/13%Time=6965DB33%P=arm-apple-darwin25.0.0%r
+SF:(RTSPRequest,8E,"RTSP/1\.0\x20403\x20Forbidden\r\nContent-Length:\x200\
+SF:r\nServer:\x20AirTunes/925\.5\.1\r\nX-Apple-ProcessingTime:\x201\r\nX-A
+SF:pple-RequestReceivedTimestamp:\x2093211784\r\n\r\n")%r(GetRequest,8E,"H
+SF:TTP/1\.1\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirT
+SF:unes/925\.5\.1\r\nX-Apple-ProcessingTime:\x200\r\nX-Apple-RequestReceiv
+SF:edTimestamp:\x2093216790\r\n\r\n")%r(HTTPOptions,8E,"HTTP/1\.1\x20403\x
+SF:20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/925\.5\.1\r\
+SF:nX-Apple-ProcessingTime:\x200\r\nX-Apple-RequestReceivedTimestamp:\x209
+SF:3216797\r\n\r\n")%r(FourOhFourRequest,8E,"HTTP/1\.1\x20403\x20Forbidden
+SF:\r\nContent-Length:\x200\r\nServer:\x20AirTunes/925\.5\.1\r\nX-Apple-Pr
+SF:ocessingTime:\x200\r\nX-Apple-RequestReceivedTimestamp:\x2093216800\r\n
+SF:\r\n")%r(SIPOptions,A0,"RTSP/1\.0\x20403\x20Forbidden\r\nContent-Length
+SF::\x200\r\nServer:\x20AirTunes/925\.5\.1\r\nCSeq:\x2042\x20OPTIONS\r\nX-
+SF:Apple-ProcessingTime:\x200\r\nX-Apple-RequestReceivedTimestamp:\x209321
+SF:6803\r\n\r\n");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 18.75 seconds

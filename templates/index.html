@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deep Recon (Async)</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Deep Recon Pipeline (Async)</h1>
+
+<form method="POST">
+    <input type="text" name="target" placeholder="domain | localhost | IP" required>
+    <select name="scan_mode">
+        <option value="safe">Safe</option>
+        <option value="extended">Extended</option>
+        <option value="full">Full</option>
+    </select>
+    <button type="submit">Run Recon</button>
+</form>
+
+{% if job_id %}
+<div class="card">
+    <p><strong>Job ID:</strong> {{ job_id }}</p>
+    <p id="progress">Starting…</p>
+</div>
+
+<div id="results" style="display:none;">
+
+    <div class="card">
+        <h2>Open Ports</h2>
+        <table id="ports-table">
+            <tr><th>Port</th><th>Service</th></tr>
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>Subdomains</h2>
+        <div id="subs"></div>
+    </div>
+
+</div>
+
+<script>
+const jobId = "{{ job_id }}";
+
+const poll = setInterval(async () => {
+    const r = await fetch(`/status/${jobId}`);
+    const data = await r.json();
+
+    document.getElementById("progress").innerText = data.progress || "";
+
+    if (data.status === "done") {
+        clearInterval(poll);
+
+        const res = data.data;
+        document.getElementById("results").style.display = "block";
+
+        res.ports.forEach(p => {
+            const row = document.createElement("tr");
+            row.innerHTML = `<td>${p.port}</td><td>${p.service}</td>`;
+            document.getElementById("ports-table").appendChild(row);
+        });
+
+        res.subdomain_results.forEach(s => {
+            const el = document.createElement("p");
+            el.innerHTML = s.probe.alive
+                ? `🌐 <strong>${s.name}</strong> → ${s.probe.url} (${s.probe.status})`
+                : `❌ <strong>${s.name}</strong>`;
+            document.getElementById("subs").appendChild(el);
+        });
+    }
+}, 2000);
+</script>
+{% endif %}
+
+</body>
+</html>
