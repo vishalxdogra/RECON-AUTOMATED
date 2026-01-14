@@ -1,9 +1,0 @@
-Target: www.google.com
-
-Server:		2409:40d5:88:a310:9ed4:a6ff:feb7:c1e9
-Address:	2409:40d5:88:a310:9ed4:a6ff:feb7:c1e9#53
-
-Non-authoritative answer:
-Name:	www.google.com
-Address: 216.58.196.100
-
